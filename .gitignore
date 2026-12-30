@@ -1,0 +1,9 @@
+StationCredentials.h
+.ota-build-*/
+build/
+*.bin
+*.elf
+*.map
+*.log
+.env
+*.zip
